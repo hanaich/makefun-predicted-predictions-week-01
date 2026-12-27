@@ -1,0 +1,1 @@
+{"description":"Arunika Probability Desk: diversified favorite-harvest + YES/NO arbitrage bot for predicted-predictions-week-01 on predicted.gg (paper).","engines":{"node":">=22"},"name":"makefun-predicted-predictions-week-01","private":true,"scripts":{"bind":"node bot/bind.mjs","bot":"node bot/bot.mjs","test":"node --test 'test/*.test.mjs'"},"type":"module","version":"1.0.0"}
